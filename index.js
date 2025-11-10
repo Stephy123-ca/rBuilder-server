@@ -1,7 +1,7 @@
 const cors=require('cors');
 const jsonServer=require('json-server');
 const server=jsonServer.create()
-const middleware=server.defaults()
+const middleware = jsonServer.defaults()
 const  route=jsonServer.router('db.json')
 
 server.use(cors());
